@@ -1,5 +1,8 @@
-This wiki contains demos of many of Tech Deck's features.
+This wiki contains demos of Tech Deck's features.
 
-[Post Demos](https://github.com/brandon-peat/TechDeck/wiki/Posts)
+[Account](https://github.com/brandon-peat/TechDeck/wiki/Account)
+[Posting](https://github.com/brandon-peat/TechDeck/wiki/Posting)
+[Chat](https://github.com/brandon-peat/TechDeck/wiki/Chat)
+
 
 
