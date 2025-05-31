@@ -4,6 +4,6 @@
 
 [Viewing My Profile & Post History](https://imgur.com/a/DOhXAqy)
 
+[Setting a Profile Picture](https://imgur.com/a/SAW1pHZ)
 
-
-
+[Setting a Banner](https://imgur.com/a/iuin0iq)
